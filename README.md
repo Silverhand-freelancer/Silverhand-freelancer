@@ -15,17 +15,17 @@ Construímos experiências digitais que combinam estética afiada com performanc
 Do design à entrega — rápido, preciso, sem enrolação.
 
 <p>
-    <a href="https://silverhand.dev">
+    <a href="https://silverhand-freelancer.vercel.app">
         <img alt="Website" title="Acesse nosso site"
             src="https://custom-icon-badges.demolab.com/badge/silverhand.dev-Acessar%20Site-7B2FFF?style=for-the-badge&logo=globe&logoColor=white&labelColor=3D0099"/>
     </a>
     &nbsp;
-    <a href="mailto:contato@silverhand.dev">
+    <a href="mailto:silverhand.contatos@gmail.com">
         <img alt="Email" title="Fale conosco"
             src="https://custom-icon-badges.demolab.com/badge/contato@silverhand.dev-Falar%20Conosco-7B2FFF?style=for-the-badge&logo=mail&logoColor=white&labelColor=3D0099"/>
     </a>
     &nbsp;
-    <a href="https://github.com/silverhand-dev?tab=repositories&sort=stargazers">
+    <a href="https://github.com/Silverhand-freelancer">
         <img alt="Stars" title="Projetos no GitHub"
             src="https://custom-icon-badges.demolab.com/github/stars/silverhand-dev?color=7B2FFF&style=for-the-badge&labelColor=3D0099&logo=star&label=estrelas"/>
     </a>
@@ -76,5 +76,7 @@ Do design à entrega — rápido, preciso, sem enrolação.
 ---
 
 <div align="center">
-  <sub>⚡ <b>SilverHand</b> — Código que corta.</sub>
+  <sub>⚡ <b>SilverHand</b> — Desenvolvimento
+freelancerfreelancer
+de alto nívelde alto nível.</sub>
 </div>
