@@ -15,10 +15,14 @@ Construímos experiências digitais que combinam estética afiada com performanc
 Do design à entrega — rápido, preciso, sem enrolação.
 
 <p>
-    <a href="https://silverhand-freelancer.vercel.app">
-        <img alt="Website" title="Acesse nosso site"
-            src="https://custom-icon-badges.demolab.com/badge//silverhand-freelancer-Acessar%20Site-7B2FFF?style=for-the-badge&logo=globe&logoColor=white&labelColor=3D0099"/>
-    </a>
+<a href="https://silverhand-freelancer.vercel.app" target="_blank">
+    <img
+        alt="Website"
+        title="Silverhand-reelancer"
+        src="https://custom-icon-badges.demolab.com/badge/-Acessar%20Site-7B2FFF?style=for-the-badge&logo=globe&logoColor=white&labelColor=3D0099"
+    />
+    
+</a>
     &nbsp;
     <a href="mailto:silverhand.contatos@gmail.com">
         <img alt="Email" title="Fale conosco"
